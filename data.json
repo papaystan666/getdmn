@@ -1,4 +1,3 @@
 {
-  "mac": "http://mac.megasapp:8080",
-  "win": "http://win.megasapp:8080"
+  "mac": "http://localhost:8081"
 }
